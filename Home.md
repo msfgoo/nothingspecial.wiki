@@ -3,3 +3,6 @@ Welcome to the nothingspecial wiki!
 Non-manual process for setting up monitoring tresholds - ML ???
 
 https://www.forbes.com/sites/oracle/2017/10/12/the-trouble-with-promises-patrick-debois-explains-serverless-and-service-full-culture/#6983f9a63a45
+
+Cgroups, namespaces, and beyond: what are containers made from?
+https://www.youtube.com/watch?v=sK5i-N34im8
