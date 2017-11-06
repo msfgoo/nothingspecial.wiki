@@ -10,3 +10,7 @@ https://www.youtube.com/watch?v=sK5i-N34im8
 https://blog.openshift.com/category/kubernetes/
 
 https://www.safaribooksonline.com/blog/2014/11/23/way-vim-ide/
+http://pythonbooks.org/for-intermediate-python-programmers/
+
+How to Win Friends and Influence People
+https://www.youtube.com/watch?v=0uMZi1gc0Nc
