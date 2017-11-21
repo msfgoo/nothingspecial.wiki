@@ -18,3 +18,5 @@ https://www.youtube.com/watch?v=0uMZi1gc0Nc
 https://12factor.net/
 
 533357296416
+
+https://opensource.googleblog.com/2017/11/container-diff-for-comparing-container-images.html
